@@ -1,2 +1,2 @@
 # xulycv-releases
-test....
+phần mềm xulyCV - phiên bản phát hành
