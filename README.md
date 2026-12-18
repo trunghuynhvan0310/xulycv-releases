@@ -2,7 +2,7 @@
 
 Phần mềm cho máy tính Windows, giúp xử lý công việc trên hệ thống Điều hành trực tuyến (ĐHTT) nhanh hơn: tự tải tài liệu của công việc về máy, xem nhiều tài liệu ngay trong phần mềm, lập báo cáo theo mẫu Word với chức năng tự động điền, rồi gửi kết quả lên ĐHTT.
 
-> Kho này là nơi **phát hành** phần mềm (bộ cài và các bản cập nhật). Kho ở chế độ riêng tư, chỉ tài khoản được cấp quyền mới tải được. Phần mềm chỉ dành cho nội bộ đơn vị, không phân phối rộng rãi.
+> Kho này là nơi **phát hành** phần mềm (bộ cài và các bản cập nhật). trong thời gian tới, Kho sẽ chuyển sang chế độ riêng tư, chỉ tài khoản được cấp quyền mới tải được. Phần mềm chỉ dành cho nội bộ đơn vị, không phân phối rộng rãi.
 
 ## Chức năng chính
 
